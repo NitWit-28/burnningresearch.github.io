@@ -1,6 +1,6 @@
 ---
-title: "Contact – LEMA Lab"
-description: "Contact and recruiting information for LEMA Lab at the National University of Singapore."
+title: "Openning"
+description: "Recruiting information for EMC<sup>2</sup></span> Lab at UNC Charlotte."
 page-layout: article
 title-block-banner: false
 css: style.css
@@ -14,16 +14,17 @@ format:
 ## Open Positions
 
 ::: {.box}
+
+Our lab has openings for 3 fully funded PhD students and several
+visiting students in 2027. Please email the application first,
+including a CV, research interests, and links to representative work.
+
 Due to the high volume of inquiries, I may not be able to respond to every
 message. If you believe you are a strong fit and do not receive a reply
 within one week, you may follow up by email using the subject line
-"NUS-LEMA Application | [Expected Role] | [Current Affiliation]".
+"UNCC-PhD Application | [Expected Role] | [Current Affiliation]".
 
-Our lab has openings for 3–6 PhD students, 1 postdoc fellow, and several
-visiting students in 2027. Please submit the application form first,
-including a CV, research interests, and links to representative work.
-
-[Application Form](https://forms.office.com/r/xrW0nmy1Gi?origin=lprLink){.btn-app}
+[Apply Now](mailto:dning@charlotte.edu?subject=Prospective%20PhD%20Student&body=Dear%20Dr.%20Ning,%0A%0A){.btn-app}
 :::
 
 ::: {.box-grid-3}
